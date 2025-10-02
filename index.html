@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Netflix Clone — Home</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="nav">
+    <div class="brand">
+      <div class="logo">NETFLIX</div>
+      <nav class="nav-links">
+        <a href="#">Home</a>
+        <a href="#">TV Shows</a>
+        <a href="#">Movies</a>
+        <a href="#">My List</a>
+      </nav>
+    </div>
+    <div class="nav-right">
+      <div class="small muted">Kids</div>
+      <div class="icon">🔍</div>
+      <div class="icon">🔔</div>
+      <div class="icon">👤</div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <h1 class="title">Featured — The Shawshank Redemption</h1>
+        <p class="desc">A banker convicted of uxoricide forms a friendship over a quarter century with a hardened convict, while maintaining his innocence and trying to remain hopeful through simple compassion.</p>
+        <div class="hero-cta">
+          <button class="btn play" onclick="openModal(sampleMovie)">▶ Play</button>
+          <button class="btn info">ⓘ More Info</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rows -->
+    <section class="container">
+      <div class="row" data-row="1">
+        <h3>Trending Now</h3>
+        <div class="row-controls">
+          <button onclick="scrollRow(-1,1)">◀</button>
+          <button onclick="scrollRow(1,1)">▶</button>
+        </div>
+        <div class="movies" id="row-1"></div>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- Modal -->
+  <div class="modal" id="modal">
+    <div class="modal-content">
+      <div class="modal-top" id="modal-top">
+        <div class="overlay">
+          <div>
+            <h2 id="modal-title"></h2>
+            <div class="small muted" id="modal-meta"></div>
+          </div>
+        </div>
+      </div>
+      <div class="modal-body">
+        <p id="modal-desc"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
